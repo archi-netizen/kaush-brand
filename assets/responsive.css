@@ -1,0 +1,108 @@
+/* Responsive layer. Loaded last on every page. Raises small type on phones and tablets,
+   and lets content grow on large monitors. */
+
+/* Phones */
+@media (max-width:700px){
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{font-size:18px;line-height:1.65}
+  .sitebrand b{font-size:15px}
+  .menu-btn{font-size:14px}
+  .nav a{font-size:16px;padding:15px 4px}
+  .kick{font-size:14px;letter-spacing:.16em}
+  .lead{font-size:20px}
+  h3{font-size:clamp(22px,6vw,26px)}
+  h4{font-size:14px}
+  .btn{font-size:15px;padding:17px 22px}
+  .phero .psub,.hero p.sub{font-size:18.5px}
+  .prose table{font-size:16px}
+  .card h3{font-size:24px}
+  .card p,.card .cb p{font-size:17px}
+  .ctag{font-size:13px}
+  .fact b{font-size:26px}
+  .fact span{font-size:16px}
+  .path p{font-size:17px}
+  .course p{font-size:17px}
+  .course .meta{font-size:15px}
+  .svc-d{font-size:17.5px}
+  .svc-l b{font-size:17px}
+  .svc-l span{font-size:16px}
+  .tbl{font-size:16px}
+  .step p{font-size:16.5px}
+  .f3-b>p{font-size:16.5px}
+  .f3-l li{font-size:16.5px}
+  .cols2{font-size:17px}
+  .ms p,.bk p{font-size:16.5px}
+  .bk-c{font-size:15.5px!important}
+  .fl span{font-size:16.5px}
+  .fcount,.split-note,.feat-by{font-size:16px}
+  .ri-c{font-size:16px}
+  .sm-l a{font-size:17px}
+  .ch-toc a{font-size:15px}
+  .ch-toc span{font-size:12.5px}
+  .langtog-l{font-size:12.5px}
+  .pub-l{font-size:14px!important}
+  .shot-bar span{font-size:13px}
+  .foot li{font-size:17px;line-height:2.1}
+  .foot p{font-size:16.5px}
+  .foot h4{font-size:13.5px}
+  .foot-bottom{font-size:14px}
+  /* home */
+  .hero .hm-pills a{font-size:17px}
+  .tg-cat .n,.tg-cat .go{font-size:13.5px}
+  .tg-cat p{font-size:16.5px}
+  .tg-tile h4{font-size:26px;max-width:none}
+  .tg-tile p{font-size:16px}
+  .hero{min-height:0!important;justify-content:flex-start!important;padding-top:44px!important;padding-bottom:40px!important}
+  .tg>a.tg-tile{min-height:190px}
+}
+
+/* Tablets */
+@media (min-width:701px) and (max-width:1100px){
+  body{font-size:17.5px}
+  .kick{font-size:13px}
+  .btn{font-size:14px}
+  .nav a{font-size:14px}
+  .card p,.card .cb p{font-size:16px}
+  .fact span{font-size:15px}
+  .svc-d{font-size:16.5px}
+  .svc-l b{font-size:16px}
+  .svc-l span{font-size:15px}
+  .course p{font-size:16px}
+  .course .meta{font-size:14px}
+  .step p,.f3-b>p,.f3-l li,.bk p,.ms p{font-size:16px}
+  .foot li{font-size:16px}
+  .foot p{font-size:15.5px}
+  .tg-cat p{font-size:15.5px}
+  .tg-tile p{font-size:15px}
+}
+
+/* Large monitors */
+@media (min-width:1600px){
+  body{font-size:19px}
+  .wrap,.bar-in,.foot-in{max-width:1720px}
+  .nav a{font-size:14px}
+  .btn{font-size:14px}
+  .kick{font-size:13px}
+  .card p,.card .cb p{font-size:16px}
+  .svc-d{font-size:17px}
+  .svc-l b{font-size:16.5px}
+  .svc-l span{font-size:15.5px}
+  .foot li{font-size:16px}
+  .foot p{font-size:15.5px}
+}
+@media (min-width:2200px){
+  body{font-size:21px}
+  .wrap,.bar-in,.foot-in{max-width:2000px}
+  .nav a,.btn{font-size:15.5px}
+  .kick{font-size:14.5px}
+  .card p,.card .cb p{font-size:18px}
+  .svc-d{font-size:19px}
+  .svc-l b{font-size:18px}
+  .svc-l span{font-size:17px}
+  .foot li,.foot p{font-size:17.5px}
+}
+
+/* Keep header and footer aligned with the page content on wide screens */
+.bar-in,.foot-in{margin-left:auto;margin-right:auto;width:100%}
+@media (min-width:1600px){.relo-note{font-size:15.5px!important}}
+@media (min-width:2200px){.relo-note{font-size:17.5px!important}}
